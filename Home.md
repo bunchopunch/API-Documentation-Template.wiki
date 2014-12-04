@@ -1,3 +1,12 @@
-Welcome to the API-Documantation wiki!
+# Welcome to the API-Documantation wiki!
 
-# Introduction
+## Introduction
+
+## Authentication
+
+## Errors
+
+## Pagination
+
+## Versioning
+
