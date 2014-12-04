@@ -1,2 +1,2 @@
-- Items
-- Tags
+- [[Items|Items-Endpoints]]
+- [[Tags|Tags-Endpoints]]
