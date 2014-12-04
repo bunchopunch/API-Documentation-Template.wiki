@@ -5,45 +5,45 @@
 | GET           | /items/search  | Search by item name |
 
 ## [GET] /items/
-### Example:
+#### Example:
 `/items`
-### Response:
+#### Response:
     {
       "json": "object"
     }
-### Description
+#### Description
 Lorem ipsum dolor sit amet.
-### PARAMETERS
+#### PARAMETERS
 | Name        | Description   |
 | ------------- | -------------- |
 | ParameterName | Lorem ipsum dolor sit amet. |
 ===
 
 ## [GET] /items/{id}
-### Example:
+#### Example:
 `/items`
-### Response:
+#### Response:
     {
       "json": "object"
     }
-### Description
+#### Description
 Lorem ipsum dolor sit amet.
-### PARAMETERS
+#### PARAMETERS
 | Name        | Description   |
 | ------------- | -------------- |
 | ParameterName | Lorem ipsum dolor sit amet. |
 ===
 
 ## [GET] /items/search
-### Example:
+#### Example:
 `/items`
-### Response:
+#### Response:
     {
       "json": "object"
     }
-### Description
+#### Description
 Lorem ipsum dolor sit amet.
-### PARAMETERS
+#### PARAMETERS
 | Name        | Description   |
 | ------------- | -------------- |
 | ParameterName | Lorem ipsum dolor sit amet. |
