@@ -11,9 +11,9 @@
     {
       "json": "object"
     }
-#### Description
+#### Description:
 Lorem ipsum dolor sit amet.
-#### PARAMETERS
+#### Parameters:
 | Name        | Description   |
 | ------------- | -------------- |
 | ParameterName | Lorem ipsum dolor sit amet. |
@@ -26,9 +26,9 @@ Lorem ipsum dolor sit amet.
     {
       "json": "object"
     }
-#### Description
+#### Description:
 Lorem ipsum dolor sit amet.
-#### PARAMETERS
+#### Parameters:
 | Name        | Description   |
 | ------------- | -------------- |
 | ParameterName | Lorem ipsum dolor sit amet. |
@@ -41,9 +41,9 @@ Lorem ipsum dolor sit amet.
     {
       "json": "object"
     }
-#### Description
+#### Description:
 Lorem ipsum dolor sit amet.
-#### PARAMETERS
+#### Parameters:
 | Name        | Description   |
 | ------------- | -------------- |
 | ParameterName | Lorem ipsum dolor sit amet. |
