@@ -11,7 +11,7 @@ Full Description Lorem ipsum dolor sit amet.
 
 | Name        | Description   |
 | ------------- | -------------- |
-| ParameterName | Lorem ipsum dolor sit amet. |
+| ParameterName | *Optional* - Lorem ipsum dolor sit amet. |
 
 ####Successful Response:
 
