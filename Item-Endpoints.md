@@ -3,3 +3,17 @@
 | GET           | /items         | Get the collection of item objects |
 | GET           | /items/{id}    | Get the details of an item object |
 | GET           | /items/search  | Search by item name |
+
+## [GET] /items/
+### Example:
+`/items`
+
+### Response:
+    {
+      "json": "object"
+    }
+### Description
+### PARAMETERS
+| Name        | Description   |
+| ------------- | -------------- |
+| ParameterName | Lorem ipsum dolor sit amet. |
