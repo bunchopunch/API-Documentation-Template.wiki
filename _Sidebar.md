@@ -1,5 +1,5 @@
 - [[Home]]
 - [[Tutorials]]
 - [[Endpoints]]
-  - [[Items|Items-Endpoints]]
+  - [[Items]]
   - [[Tags|Tags-Endpoints]] 
