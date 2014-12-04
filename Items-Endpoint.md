@@ -4,7 +4,16 @@
 
 **Command:** Example-CQRS-Command (If used)
 
-**Successful Response:**
+**Description:**
+Full Description Lorem ipsum dolor sit amet.
+
+**Parameters:**
+
+| Name        | Description   |
+| ------------- | -------------- |
+| ParameterName | Lorem ipsum dolor sit amet. |
+
+####Successful Response:
 
 **Code**: 200
 
@@ -24,6 +33,13 @@
     {
       "json": "object"
     }
+===
+
+## [POST] /items/
+
+**Example:** `/items`
+
+**Command:** Example-CQRS-Command (If used)
 
 **Description:**
 Full Description Lorem ipsum dolor sit amet.
@@ -33,4 +49,25 @@ Full Description Lorem ipsum dolor sit amet.
 | Name        | Description   |
 | ------------- | -------------- |
 | ParameterName | Lorem ipsum dolor sit amet. |
+
+####Successful Response:
+
+**Code**: 200
+
+**Header:** `Location=/Some/location`
+
+    {
+      "json": "object"
+    }
+####Error Response:
+
+**Code**: 500
+
+**Header:** `Location=/Some/location/{NewItemId}`
+
+**Body:**
+
+    {
+      "json": "object"
+    }
 ===
