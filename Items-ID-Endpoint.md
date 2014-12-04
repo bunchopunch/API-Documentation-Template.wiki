@@ -1,6 +1,6 @@
 ## [GET] /items/{id}
 
-**Example:** `/items`
+**Example:** `/items/19564`
 
 **Command:** Example-CQRS-Command (If used)
 
