@@ -8,14 +8,24 @@
 
 **Example:** `/items`
 
-**Command:** Example-CQRS-Command
+**Command:** Example-CQRS-Command (If used)
 
 **Successful Response:**
+
+**Code**: 200
+
+**Header:** `Location=/Some/location`
 
     {
       "json": "object"
     }
-**Error Response:**
+####Error Response:
+
+**Code**: 500
+
+**Header:** `Location=/Some/location/{NewItemId}`
+
+**Body:**
 
     {
       "json": "object"
