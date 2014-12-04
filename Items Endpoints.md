@@ -10,7 +10,12 @@
 
 **Command:** Example-CQRS-Command
 
-**Response:**
+**Successful Response:**
+
+    {
+      "json": "object"
+    }
+**Error Response:**
 
     {
       "json": "object"
