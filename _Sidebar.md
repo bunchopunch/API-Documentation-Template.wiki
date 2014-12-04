@@ -2,4 +2,4 @@
 - [[Tutorials]]
 - [[Endpoints]]
   - [[Items]]
-  - [[Tags|Tags-Endpoints]] 
+  - [[Tags]] 
