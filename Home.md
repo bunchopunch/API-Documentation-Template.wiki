@@ -1,4 +1,4 @@
-# Welcome to the API-Documantation wiki!
+Welcome to the API-Documantation wiki!
 
 ## Introduction
 
