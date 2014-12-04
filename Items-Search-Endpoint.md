@@ -1,10 +1,19 @@
 ## [GET] /items/search
 
-**Example:** `/items/search`
+**Example:** `/items/search?q=thing`
 
 **Command:** Example-CQRS-Command (If used)
 
-**Successful Response:**
+**Description:**
+Full Description Lorem ipsum dolor sit amet.
+
+**Parameters:**
+
+| Name        | Description   |
+| ------------- | -------------- |
+| ParameterName | *Optional* - Lorem ipsum dolor sit amet. |
+
+####Successful Response:
 
 **Code**: 200
 
@@ -24,13 +33,4 @@
     {
       "json": "object"
     }
-
-**Description:**
-Full Description Lorem ipsum dolor sit amet.
-
-**Parameters:**
-
-| Name        | Description   |
-| ------------- | -------------- |
-| ParameterName | Lorem ipsum dolor sit amet. |
 ===
