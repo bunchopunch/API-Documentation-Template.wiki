@@ -18,6 +18,8 @@ Full Description Lorem ipsum dolor sit amet.
 **Code**: 200
 
 **Header:** `Location=/Some/location`
+
+**Body:**
 ````
 {
   "json": "object"
@@ -57,6 +59,8 @@ Full Description Lorem ipsum dolor sit amet.
 **Code**: 200
 
 **Header:** `Location=/Some/location`
+
+**Body:**
 ````
 {
   "json": "object"
