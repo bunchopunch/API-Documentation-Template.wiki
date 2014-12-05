@@ -4,3 +4,4 @@
   - [[Tags]]
 - [[Tutorials]]
 - [[Examples]]
+  - [[Sample Application]]
