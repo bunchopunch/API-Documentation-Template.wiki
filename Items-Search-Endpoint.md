@@ -19,9 +19,12 @@ Full Description Lorem ipsum dolor sit amet.
 
 **Header:** `Location=/Some/location`
 
-    {
-      "json": "object"
-    }
+**Body:**
+````
+{
+  "json": "object"
+}
+````
 ####Error Response:
 
 **Code**: 500
@@ -29,8 +32,9 @@ Full Description Lorem ipsum dolor sit amet.
 **Header:** `Location=/Some/location/{NewItemId}`
 
 **Body:**
-
-    {
-      "json": "object"
-    }
+````
+{
+  "json": "object"
+}
+````
 ===
