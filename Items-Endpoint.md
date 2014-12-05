@@ -18,10 +18,11 @@ Full Description Lorem ipsum dolor sit amet.
 **Code**: 200
 
 **Header:** `Location=/Some/location`
-
-    {
-      "json": "object"
-    }
+````
+{
+  "json": "object"
+}
+````
 ####Error Response:
 
 **Code**: 500
@@ -29,10 +30,11 @@ Full Description Lorem ipsum dolor sit amet.
 **Header:** `Location=/Some/location/{NewItemId}`
 
 **Body:**
-
-    {
-      "json": "object"
-    }
+````
+{
+  "json": "object"
+}
+````
 ===
 
 ## [POST] /items/
@@ -55,10 +57,11 @@ Full Description Lorem ipsum dolor sit amet.
 **Code**: 200
 
 **Header:** `Location=/Some/location`
-
-    {
-      "json": "object"
-    }
+````
+{
+  "json": "object"
+}
+````
 ####Error Response:
 
 **Code**: 500
@@ -66,8 +69,9 @@ Full Description Lorem ipsum dolor sit amet.
 **Header:** `Location=/Some/location/{NewItemId}`
 
 **Body:**
-
-    {
-      "json": "object"
-    }
+````
+{
+  "json": "object"
+}
+````
 ===
