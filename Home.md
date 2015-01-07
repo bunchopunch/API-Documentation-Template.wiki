@@ -1,7 +1,7 @@
 Welcome to the API-Documantation wiki!
 
 ## Introduction
-What type of API is this, anyway?
+What type of API is this, anyway? Do you want to highlight any core concepts that guide the development of the API.
 ## Authentication
 How is authentication handled? Bear in mind that you may have mention tokens or some kind of contraption in the details of specific endpoints that require them.
 ## Errors
