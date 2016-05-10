@@ -1,4 +1,4 @@
-Welcome to the API-Documantation Wiki! The items on this page are meant to be suggestions. It may be advantageous to keep this overview on the home page, or to break these items out into their own pages.
+Welcome to the API-Documentation Wiki! The items on this page are meant to be suggestions. It may be advantageous to keep this overview on the home page, or to break these items out into their own pages.
 
 ## Introduction
 What type of API is this, anyway? Do you want to highlight any core concepts that guide the development of the API.
